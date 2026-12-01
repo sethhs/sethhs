@@ -1,13 +1,15 @@
 <div align="center">
 
-<a href="https://seths.gay/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1200&color=555555&center=true&vCenter=true&width=500&height=50&lines=hey%2C+i'm+seth;https%3A%2F%2Fseths.gay%2F" alt="hey, i'm seth" /></a>
+<a href="https://seths.gay/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=1200&color=7a7a7a&center=true&vCenter=true&width=500&height=50&lines=hey%2C+i'm+seth;https%3A%2F%2Fseths.gay%2F" alt="hey, i'm seth" /></a>
+
+<sub>i make random open source projects, listen to a lot of music and make my own</sub>
 
 <br />
 
-<a href="https://github.com/sethhs?tab=followers"><img src="https://img.shields.io/github/followers/sethhs?label=followers&style=for-the-badge&color=555555&labelColor=1a1a1a&logo=github" alt="Followers" /></a>
-<a href="https://github.com/sethhs?tab=repositories"><img src="https://img.shields.io/github/stars/sethhs?label=stars&style=for-the-badge&color=555555&labelColor=1a1a1a&logo=github" alt="Stars" /></a>
-<img src="https://komarev.com/ghpvc/?username=sethhs&label=views&color=555555&style=for-the-badge" alt="Profile views" />
-<a href="https://seths.gay/"><img src="https://img.shields.io/badge/seths.gay-555555?style=for-the-badge&labelColor=1a1a1a&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/sethhs?tab=followers"><img src="https://img.shields.io/github/followers/sethhs?label=followers&style=for-the-badge&color=7a7a7a&labelColor=1a1a1a&logo=github" alt="Followers" /></a>
+<a href="https://github.com/sethhs?tab=repositories"><img src="https://img.shields.io/github/stars/sethhs?label=stars&style=for-the-badge&color=7a7a7a&labelColor=1a1a1a&logo=github" alt="Stars" /></a>
+<img src="https://komarev.com/ghpvc/?username=sethhs&label=views&color=7a7a7a&style=for-the-badge" alt="Profile views" />
+<a href="https://seths.gay/"><img src="https://img.shields.io/badge/seths.gay-7a7a7a?style=for-the-badge&labelColor=1a1a1a&logo=googlechrome&logoColor=white" alt="Website" /></a>
 
 <br /><br />
 
